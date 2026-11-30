@@ -1,0 +1,74 @@
+{
+  "project": "episode-slug",
+  "format": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "totalDurationInFrames": 450,
+  "globalGrade": {
+    "filmGrainOpacity": 0.045,
+    "defaultVignetteRatio": 0.68
+  },
+  "shots": [
+    {
+      "id": "S01_MAP_COLD_OPEN",
+      "from": 0,
+      "durationInFrames": 120,
+      "mode": "MOGFX_MAP",
+      "mood": "parchment_desk",
+      "keyLightSide": "left",
+      "rimSheenHex": "#FFECC2",
+      "camera": {
+        "rig": "flat_lay_desk",
+        "zoom": [1.0, 1.16],
+        "panX": [30, -45],
+        "panY": [15, -20],
+        "shake": { "startFrame": 88, "duration": 5, "intensity": 18 }
+      },
+      "transitionOut": { "type": "cross_dissolve", "durationInFrames": 8 },
+      "sfx": [
+        { "id": "paper_slide", "atLocalFrame": 2 },
+        { "id": "marker_draw", "atLocalFrame": 22 },
+        { "id": "stamp_slam_thud", "atLocalFrame": 88 }
+      ]
+    },
+    {
+      "id": "S02_BOOK_PORTAL",
+      "from": 112,
+      "durationInFrames": 108,
+      "mode": "MOGFX_OPEN_BOOK",
+      "mood": "warm_interior_lamp",
+      "keyLightSide": "left",
+      "rimSheenHex": "#FFE6A8",
+      "camera": {
+        "rig": "portal_fly_through",
+        "zoom": [1.0, 4.4],
+        "panX": [0, -240]
+      },
+      "transitionOut": { "type": "portal_blend", "durationInFrames": 12 },
+      "sfx": [
+        { "id": "book_page_flip", "atLocalFrame": 20 },
+        { "id": "portal_whoosh", "atLocalFrame": 64 }
+      ]
+    },
+    {
+      "id": "S03_WORLD_PATROL",
+      "from": 208,
+      "durationInFrames": 242,
+      "mode": "WORLD_SCENE",
+      "mood": "golden_sunset",
+      "keyLightSide": "left",
+      "rimSheenHex": "#FFF3CC",
+      "camera": {
+        "rig": "horizontal_side_track",
+        "zoom": [1.04, 1.0],
+        "scrollX": [0, 1280]
+      },
+      "transitionOut": { "type": "fade_black", "durationInFrames": 10 },
+      "sfx": [
+        { "id": "ambience_sunset", "atLocalFrame": 0 },
+        { "id": "footsteps_dirt", "atLocalFrame": 12 }
+      ]
+    }
+  ]
+}

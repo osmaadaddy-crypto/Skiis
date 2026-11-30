@@ -1,0 +1,128 @@
+{
+  "project": "grove-street-pilot",
+  "format": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "totalDurationInFrames": 900,
+  "globalGrade": {
+    "filmGrainOpacity": 0.045,
+    "defaultVignetteRatio": 0.66
+  },
+  "shots": [
+    {
+      "id": "S01_MAP_COLD_OPEN",
+      "from": 0,
+      "durationInFrames": 120,
+      "mode": "MOGFX_MAP",
+      "mood": "parchment_desk",
+      "keyLightSide": "left",
+      "rimSheenHex": "#FFECC2",
+      "camera": {
+        "rig": "flat_lay_desk",
+        "zoom": [1.0, 1.16],
+        "panX": [35, -45],
+        "shake": { "startFrame": 88, "duration": 5, "intensity": 18 }
+      },
+      "transitionOut": { "type": "cross_dissolve", "durationInFrames": 8 },
+      "sfx": [
+        { "id": "paper_slide", "atLocalFrame": 2 },
+        { "id": "marker_draw", "atLocalFrame": 24 },
+        { "id": "stamp_slam_thud", "atLocalFrame": 88 }
+      ]
+    },
+    {
+      "id": "S02_ARCHIVE_BOOK_PORTAL",
+      "from": 112,
+      "durationInFrames": 128,
+      "mode": "MOGFX_OPEN_BOOK",
+      "mood": "warm_interior_lamp",
+      "keyLightSide": "left",
+      "rimSheenHex": "#FFE6A8",
+      "camera": {
+        "rig": "portal_fly_through",
+        "zoom": [1.0, 4.5],
+        "panX": [0, -240]
+      },
+      "transitionOut": { "type": "cut", "durationInFrames": 0 },
+      "sfx": [
+        { "id": "book_page_flip", "atLocalFrame": 24 },
+        { "id": "portal_whoosh", "atLocalFrame": 70 }
+      ]
+    },
+    {
+      "id": "S03_CHAPTER_I_CARD",
+      "from": 240,
+      "durationInFrames": 75,
+      "mode": "MOGFX_CHAPTER",
+      "mood": "pitch_black",
+      "keyLightSide": "top",
+      "rimSheenHex": "#D8AE5E",
+      "camera": {
+        "rig": "push_hold",
+        "zoom": [1.0, 1.045]
+      },
+      "transitionOut": { "type": "fade_in", "durationInFrames": 8 },
+      "sfx": [
+        { "id": "chapter_bass_swell", "atLocalFrame": 0 }
+      ]
+    },
+    {
+      "id": "S04_GROVE_STREET_SUNSET",
+      "from": 315,
+      "durationInFrames": 270,
+      "mode": "WORLD_SCENE",
+      "mood": "golden_sunset",
+      "keyLightSide": "left",
+      "rimSheenHex": "#FFF3CC",
+      "camera": {
+        "rig": "horizontal_side_track",
+        "zoom": [1.04, 1.0],
+        "scrollX": [0, 1260]
+      },
+      "transitionOut": { "type": "cross_dissolve", "durationInFrames": 8 },
+      "sfx": [
+        { "id": "ambience_sunset_neighborhood", "atLocalFrame": 0 },
+        { "id": "footsteps_asphalt", "atLocalFrame": 12 }
+      ]
+    },
+    {
+      "id": "S05_POLAROID_BETRAYAL",
+      "from": 577,
+      "durationInFrames": 173,
+      "mode": "MOGFX_POLAROID",
+      "mood": "warm_interior_lamp",
+      "keyLightSide": "left",
+      "rimSheenHex": "#FFE6A8",
+      "camera": {
+        "rig": "flat_lay_desk",
+        "zoom": [1.08, 0.88],
+        "shake": { "startFrame": 118, "duration": 5, "intensity": 20 }
+      },
+      "transitionOut": { "type": "cut", "durationInFrames": 0 },
+      "sfx": [
+        { "id": "polaroid_snap_1", "atLocalFrame": 12 },
+        { "id": "polaroid_snap_2", "atLocalFrame": 34 },
+        { "id": "stamp_slam_thud", "atLocalFrame": 118 }
+      ]
+    },
+    {
+      "id": "S06_NEON_POLICE_CLIMAX",
+      "from": 750,
+      "durationInFrames": 150,
+      "mode": "WORLD_SCENE",
+      "mood": "neon_night",
+      "keyLightSide": "dual-neon",
+      "rimSheenHex": "#FF5C77",
+      "camera": {
+        "rig": "push_hold",
+        "zoom": [1.02, 1.11]
+      },
+      "transitionOut": { "type": "fade_black", "durationInFrames": 12 },
+      "sfx": [
+        { "id": "distant_police_siren", "atLocalFrame": 0 },
+        { "id": "bubble_pop_subtle", "atLocalFrame": 44 }
+      ]
+    }
+  ]
+}
